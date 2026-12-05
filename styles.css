@@ -50,6 +50,12 @@ body{
     max-width:var(--measure);
     font-size:1.25rem;
 }
+.bar{
+    fill:var(--color-action);
+}
+.bar-highlight {
+    fill: var(--color-focus);
+}
 main{
     max-width:72rem;
     margin:auto;
