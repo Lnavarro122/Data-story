@@ -1,15 +1,26 @@
-Preserve the six requirement IDs D1–D6 while replacing every placeholder with your own sourced content and design decisions. Bring forward your Module 1 reset, tokens, and typography. Do not use JavaScript. The Canvas assessment page defines the required evidence, tests, submission, AI boundaries, and rubric.
-D1 Story Frame
+The Year The Ice Caves Returned
+Git 337
+Luis Navarro
+Files:
+index
+screenshots
+images
+screenshots
 
-D2
-
-D3 Accessible data table
-Date accessed: Dec 4th 2026
 
 
-D4
+Test 1: 
+Viewport: 320,768,1280px passed all tests was able to scroll. Nothing felt crammed.
+Keyboard: Tabbed through the page and links successfully. Passed
+W3C, w3 Validator: At first I made my whole page clickable because I didn't close <a>. I typos that I need to clean up a lot of. Both tests were successful. I took screenshots. Passed
+Zoom: 200% zoom nothing cut off. I saw my structure of my texts hold up well. successful
+Source to data spot check: NPS was sourced throughout the page and on the source lists. I didn't have write anything in a caption for an image and that was making things break. I found that I hadn't sourced it correctly then fixed it. Passed
+SVG chart: The svg chart wasn't showing the correct colors. I discovered I had two "highlight" elements and cancle one another out. i fixed it and it passed.
+Accessibility: The images and the charts were accessible in DevTools. I see captions and text provided on images and charts. Passed.
+Images off: Turned images off by renaming my folder temporarily. I took screenshots, an empty box that shows its caption and looks like a placeholder box. I changed it back and it passed.
 
-D5
+
+
 
 D6 AI disclosure
 I used Claude by Anthropic for idea generation for the data Story
