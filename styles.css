@@ -8,6 +8,7 @@
 --color-action-text:#ffffff;
 --color-focus: #b35f00;
 --color-link: #313715;
+--color-bar: #f3d3b5;
 
 --space-1: 0.5rem;
 --space-2: 1rem;
@@ -34,13 +35,38 @@ body{
     margin:0;
     color:var(--color-text);
     background:var(--color-surface);
-    font-family:Arial,sans-serif;
-    line-height:1.6;
+    font-family:var(--font-body);
+    line-height:var(--line-height);
+}
+h1 {
+    font-size: var(--font-heading);
+}
+h2{
+    font-size:var(--text-h2);
+}
+h3{
+    font-size: var(--text-h3);
+}
+p, li {
+    max-width: var(--measure);
+}
+:focus-visible {
+    outline: var(--foucs-width) var(--color-focus);
+    outline-offset: var(--focus-width);
+}
+a{
+    color: var(--color-link);
 }
 .story-header{
     padding:clamp(2rem,6vw,5rem);
     background:var(--color-action);
-    color:#fff;
+    color:var(--color-action-text);
+}
+.story-header a{
+    color: var(--color-action-text);
+}
+.story-header :focus-visible {
+    outline-color:var(--color-action-text);
 }
 .eyebrow{
     color:var(--color-accent);
