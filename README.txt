@@ -18,3 +18,10 @@ Me: "Idea generate for single page editorial data story. Topics like national pa
 The Ice Age Trail, mile by mile: a long horizontal "trail strip" chart of the ~1,200-mile route, showing finished vs. connecting-road segments and the counties it passes through. Data: Ice Age Trail Alliance, WI DNR.
 When the sea caves freeze: Apostle Islands ice-cave visitor spikes plotted against the years the lake ice was safe enough to open them. Data: NPS, NOAA ice cover.
 What I accepted: I accepted the When the caves freeze in Apostle Island option because it focuses on a decline in visitors that I find interesting to learn about.
+
+Sources:
+https://www.nps.gov/apis/mainland-caves-winter.htm
+
+https://irma.nps.gov/Stats/SSRSReports/National%20Reports/Annual%20Visitation%20and%20Record%20Year%20by%20Park%20(1904%20-%20Last%20Calendar%20Year)
+
+https://www.nps.gov/apis/learn/management/statistics.htm
