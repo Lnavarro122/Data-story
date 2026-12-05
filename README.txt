@@ -7,9 +7,11 @@ screenshots
 images
 screenshots
 
+Two Github URLS: https://lnavarro122.github.io/Data-story/
+https://github.com/Lnavarro122/Data-story
 
 
-Test 1: 
+TestS: 
 Viewport: 320,768,1280px passed all tests was able to scroll. Nothing felt crammed.
 Keyboard: Tabbed through the page and links successfully. Passed
 W3C, w3 Validator: At first I made my whole page clickable because I didn't close <a>. I typos that I need to clean up a lot of. Both tests were successful. I took screenshots. Passed
@@ -19,7 +21,11 @@ SVG chart: The svg chart wasn't showing the correct colors. I discovered I had t
 Accessibility: The images and the charts were accessible in DevTools. I see captions and text provided on images and charts. Passed.
 Images off: Turned images off by renaming my folder temporarily. I took screenshots, an empty box that shows its caption and looks like a placeholder box. I changed it back and it passed.
 
-
+Repair: Throughout this build I had a lot of repair because I was trying to work quick to turn it in before the deadline.
+I ran into issues where I put a capital <P>. Couldn't figure out why my images weren't even. They had different default settings my repair: figure img {
+    width: 100%;
+    aspect-ratio: 3 /2;
+    object-fit: cover;
 
 
 D6 AI disclosure
